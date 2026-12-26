@@ -44,6 +44,13 @@ the repository root, where `.iwe/` lives; document keys are relative to `docs/kn
 [plume-works/agent-devcontainer](https://github.com/plume-works/agent-devcontainer) provides
 the IWE skills (`/agentdev:iwe-plan`, `/agentdev:iwe-implement`, …).
 
+## Shared decisions
+
+Before a design, tooling, or configuration decision, run
+`/agentdev-iwe:shared-knowledge-base`. It reads the decisions that several repositories share. An
+accepted shared decision takes precedence over a decision of this repository, unless this
+repository records an explicit exception.
+
 ## Packaging the extensions for a manual test
 
 `bun run package` writes each VSIX next to its package (`packages/<name>/*.vsix`, ignored
