@@ -19,7 +19,7 @@
     "bump": "bun packages/release/src/bump.ts"
   },
   "devDependencies": {
-    "@types/bun": "1.3.10",
+    "@types/bun": "1.5.0",
     "@types/vscode": "1.93.0",
     "@vscode/vsce": "3.6.2",
     "ovsx": "1.3.0",
