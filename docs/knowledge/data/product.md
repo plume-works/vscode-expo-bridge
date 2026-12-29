@@ -89,7 +89,8 @@ protocol and security contract.
 Canonical in `AGENTS.md` at the repository root (`CLAUDE.md` only includes it):
 
 - JavaScript runs through `bun` and `bunx` only.
-- Every change bumps the patch with `bun run bump`.
+- Every change bumps the patch with `bun run bump`, except Renovate's pull
+  requests.
 - `docs/protocol.md` changes in the same change as the code it describes.
 - Scratch files go in `./.tmp/` at the repository root.
 - Code anchors are verified against the current checkout, never cited from

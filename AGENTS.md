@@ -23,7 +23,7 @@ files go in `./.tmp/` at the repository root (ignored by git).
 ## Rules every change keeps
 
 - **Bump the patch.** Every change runs `bun run bump`; the pack and both extensions always
-  share one version (`README.md`, Versioning).
+  share one version (`README.md`, Versioning). Renovate's pull requests are exempt.
 - **The protocol is the contract.** A change to an action, a request or result field, an
   error, or the security model updates `docs/protocol.md` in the same change. Host and
   workspace extensions of different versions keep working within one protocol version; an

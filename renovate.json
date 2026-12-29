@@ -1,4 +1,11 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>plume-works/agent-main//renovate/default"]
+  "extends": ["github>plume-works/agent-main//renovate/standard"],
+  "packageRules": [
+    {
+      "description": "The version must match the oldest VS Code that engines.vscode supports",
+      "matchPackageNames": ["@types/vscode"],
+      "enabled": false
+    }
+  ]
 }
