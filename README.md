@@ -127,8 +127,8 @@ bun run bump        # next patch version for all three extensions
 
 The pack and both extensions always carry the same version. An odd minor is a pre-release
 line and an even minor a release, since the galleries accept only `major.minor.patch`.
-Every change bumps the patch with `bun run bump`; `bun run bump <version>` starts a new
-minor line.
+Every change bumps the patch with `bun run bump`, except Renovate's pull requests;
+`bun run bump <version>` starts a new minor line.
 
 ## Releasing
 
