@@ -1,10 +1,7 @@
 ---
 type: tracker
-description: What the Expo Bridge is, who it is for, and the decisions every plan and spec derives from.
+description: What the Expo Bridge is, who it is for, and the decisions every plan and ADR derives from.
 stage: living
-generated:
-  by: claude-code/opus-5.5
-  at: 2026-10-28T16:40:00Z
 sources:
 - resource: README.md
 - resource: package.json
@@ -28,7 +25,7 @@ fall back to EAS cloud.
 
 It is pre-1.0: the pack and both extensions ship on the `0.x` lines, an odd
 minor as a pre-release, to the Visual Studio Marketplace and Open VSX. The next
-work is the backlog head.
+work is the head of the build order.
 
 ## Users
 
@@ -81,6 +78,11 @@ protocol and security contract.
 - **No network port.** Container-to-Mac traffic goes only through VS Code
   command routing; the bridge opens no listening port and needs no firewall
   allowlist change.
+- **What `eas build --local` decides.** It uses the Mac's bun and Node whatever
+  `eas.json` pins, starts each build from an empty directory, and does not
+  resolve EAS "Secret" environment variables, so a value that a build needs
+  comes from the Mac's environment. eas-cli accepts no `cocoapods` or `fastlane`
+  field in an `eas.json` profile, so `status` probes both tools on the Mac.
 - License MIT; VS Code engine `^1.93.0`; published to both the Visual Studio
   Marketplace and Open VSX.
 
@@ -95,9 +97,3 @@ Canonical in `AGENTS.md` at the repository root (`CLAUDE.md` only includes it):
 - Scratch files go in `./.tmp/` at the repository root.
 - Code anchors are verified against the current checkout, never cited from
   memory.
-
-## Changelog
-
-- 2026-10-28 — filled from the repository and the maintainer's answers; the
-  bridge's design, plans, bugs, and backlog moved in from
-  plume-works/agent-devcontainer.
