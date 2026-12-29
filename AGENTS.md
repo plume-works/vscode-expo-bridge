@@ -40,9 +40,9 @@ files go in `./.tmp/` at the repository root (ignored by git).
 Design decisions, plans, bugs, and the backlog live in the IWE workspace under
 `docs/knowledge/data/`; follow `docs/knowledge/AGENTS.md` when changing it. Run `iwe` from
 the repository root, where `.iwe/` lives; document keys are relative to `docs/knowledge/`
-(`data/plans/<slug>`). The `agentdev` plugin from
+(`data/plans/<slug>`). The `agentdev-iwe` plugin from
 [plume-works/agent-devcontainer](https://github.com/plume-works/agent-devcontainer) provides
-the IWE skills (`/agentdev:iwe-plan`, `/agentdev:iwe-implement`, …).
+the IWE skills (`/agentdev-iwe:iwe-plan`, `/agentdev-iwe:iwe-implement`, …).
 
 ## Shared decisions
 
