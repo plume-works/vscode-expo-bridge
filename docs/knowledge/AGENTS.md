@@ -100,10 +100,18 @@ software project's memory and system of record. The division of labor:
   Ignore them when reporting on the real knowledge base; the setup skill deletes
   them at the end of onboarding.
 
-## Where narrative is the format
+## Record what is settled
 
-One rule binds every file: record what is settled, not the path taken to settle
-it. Two places in `data/` are the exception, by design, and only these:
+Every file here records what is settled, not the path taken to settle it. The
+test: would this still be true if the work had gone right the first time, and if
+the code were rewritten from scratch? If not, leave it out.
+
+- **Durable** — a decision and who made it, a constraint, a root cause, a
+  rejected alternative, an invariant, an interface.
+- **Not durable** — how a decision was reached, the attempts that failed on the
+  way, CI run IDs, what a tool did on one day. These belong in the conversation.
+
+Two places in `data/` hold narrative, by design, and only these:
 
 - `data/bugs/` requires Reproduction and Root cause.
 - A plan's `## Verification results` holds results of the `## Verification`
