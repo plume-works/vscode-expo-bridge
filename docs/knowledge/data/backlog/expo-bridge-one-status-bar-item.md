@@ -23,5 +23,4 @@ panel already offers the host's fixes.
 Anchors:
 
 - `packages/host/src/extension.ts@activate.fixItem` — the host's fix item
-- `packages/workspace/src/ui.ts@activateUi.createStatusBarItem` — the
-  workspace's status item
+- `packages/workspace/src/ui.ts@activateUi.item` — the workspace's status item

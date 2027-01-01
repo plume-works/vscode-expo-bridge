@@ -79,9 +79,9 @@ software project's memory and system of record. The division of labor:
   changed and when.
 - **Queries select documents by `type` and frontmatter fields.** No document
   lists the documents of a type.
-- **`data/` is an OKF (Open Knowledge Format) v0.2 bundle**, and CI checks
-  conformance on each commit. Never unbind a schema to get around `okf.yaml` or
-  `okf-index.yaml`.
+- **`data/` is an OKF (Open Knowledge Format) v0.2 bundle**, and
+  `iwe schema validate` checks conformance; run it before each commit. Never
+  unbind a schema to get around `okf.yaml` or `okf-index.yaml`.
 - **Links carry `.md`** — `refs_extension = ".md"`, so a link resolves for
   readers outside iwe. Run `iwe normalize` after bulk edits rather than
   hand-writing link targets.

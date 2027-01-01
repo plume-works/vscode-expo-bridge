@@ -10,8 +10,9 @@ sources:
 # Extension publishing as built
 
 A version tag publishes the pack and both extensions to the Visual Studio
-Marketplace and to Open VSX. Each registry accepts the OIDC token of the GitHub
-job, so the repository holds no publishing token.
+Marketplace and to Open VSX. The Marketplace takes a Microsoft Entra token that
+the job gets for its GitHub OIDC token, and Open VSX takes the OIDC token
+itself, so the repository holds no publishing token.
 
 ## Parts
 
@@ -28,8 +29,12 @@ job, so the repository holds no publishing token.
   `gh api repos/plume-works/vscode-expo-bridge/environments/release/deployment-branch-policies`.
 - It holds two secrets, `AZURE_CLIENT_ID` and `AZURE_TENANT_ID`. Read:
   `gh api repos/plume-works/vscode-expo-bridge/environments/release/secrets`.
-- Those secrets name a user-assigned managed identity in Azure. Its federated
-  credential has the subject
+- Those secrets name a user-assigned managed identity in Azure. Azure DevOps
+  shows it as `<tenant>\ff8195d2-f323-4507-99e7-6d55e837b35d`. Read: the log of
+  a run of `marketplace-identity.yml`.
+- That identity holds the Reader role on the resource group `vscode-publishing`.
+  Read: the role assignments of the resource group in the Azure portal.
+- Its federated credential has the subject
   `repo:plume-works@309183396/vscode-expo-bridge@1427809780:environment:release`.
   Read: the federated credentials of the managed identity in the Azure portal.
 - That identity is a member of the Marketplace publisher `plume-works` with the

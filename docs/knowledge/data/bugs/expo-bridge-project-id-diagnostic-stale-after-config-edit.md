@@ -41,8 +41,7 @@ the `easProjectId` check in its stored status result, then redraw.
 
 ## Key references
 
-- `packages/workspace/src/extension.ts@activate.configWatcher.forget` — the
-  config watcher's handler, which clears the project ID cache and calls
-  `ui.refresh()` only
+- `packages/workspace/src/extension.ts@activate.forget` — the config watcher's
+  handler, which clears the project ID cache and calls `ui.refresh()` only
 - `packages/workspace/src/statusstore.ts@StatusStore.record` — the only writer
   of a folder's status result

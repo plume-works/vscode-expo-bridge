@@ -10,8 +10,8 @@ them. So each request names the workspace folder that contains the working
 directory, and the host finds the Mac path of that folder in the bind mounts of
 the running container. Only the running container shows the mounts that are in
 force. When the folder does not map, the request is unavailable, and the host
-never falls back to the root of the window. The change raised the protocol to
-version 2.
+never falls back to the root of the window. Protocol version 2 requires `folder`
+in every request.
 
 ## Considered Options
 
