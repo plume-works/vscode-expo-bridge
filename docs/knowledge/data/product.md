@@ -81,8 +81,8 @@ protocol and security contract.
 - **What `eas build --local` decides.** It uses the Mac's bun and Node whatever
   `eas.json` pins, starts each build from an empty directory, and does not
   resolve EAS "Secret" environment variables, so a value that a build needs
-  comes from the Mac's environment. eas-cli accepts no `cocoapods` or `fastlane`
-  field in an `eas.json` profile, so `status` probes both tools on the Mac.
+  comes from the Mac's environment. It ignores the `cocoapods` and `fastlane`
+  versions that a profile sets, so `status` probes both tools on the Mac.
 - License MIT; VS Code engine `^1.93.0`; published to both the Visual Studio
   Marketplace and Open VSX.
 
