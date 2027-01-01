@@ -1,11 +1,10 @@
 ---
 type: bug
+stage: pending
+severity: low
 description: The Expo bridge host's CocoaPods fix runs brew install cocoapods, which leaves an installed but unlinked keg unlinked, so pod stays off the PATH and the check stays failing.
-generated:
-  by: claude-code/opus-5.5
-  at: 2026-10-28T16:52:14Z
 sources:
-- resource: docs/knowledge/data/plans/20261026-expo-bridge-panel.md
+- resource: docs/knowledge/data/archive/next-release/plans/20261026-expo-bridge-panel.md
 ---
 
 # Bug: the Expo bridge's CocoaPods fix does not repair an unlinked keg
@@ -32,17 +31,12 @@ The fix's only command is `brew install cocoapods`. Homebrew does not link an
 installed keg on `install`, so the fix cannot reach a state where the keg exists
 but its `pod` link does not.
 
-## Fix
+## Potential solution
 
-Not fixed. The fix could run `brew link cocoapods` when `brew list cocoapods`
-succeeds, and `brew install cocoapods` otherwise. Low severity: only an explicit
-unlink reaches this state.
+Run `brew link cocoapods` when `brew list cocoapods` succeeds, and
+`brew install cocoapods` otherwise. Only an explicit unlink reaches this state.
 
 ## Key references
 
-Verified anchor points (line numbers as of 2026-10-28):
-
-In `plume-works/vscode-expo-bridge` at `f269245`:
-
-- `packages/host/src/fix.ts:38` — the `cocoapods` step; `:42` — its single
-  `brew install cocoapods` command
+- `packages/host/src/fix.ts@planFixes` › "brew install cocoapods" — the only
+  command of the `cocoapods` step

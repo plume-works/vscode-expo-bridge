@@ -1,16 +1,14 @@
 ---
 type: task
 created: 2026-10-28
-stage: planned
+stage: pending
+rank: 100
 priority: high
 description: Ship an agent skill that teaches the Expo bridge's eas-host sequence, generated from the same source as eas-host --help, delivered through a plugin marketplace, installed by the workspace extension, or both.
-generated:
-  by: claude-code/opus-5.5
-  at: 2026-10-28T17:05:00Z
 sources:
 - resource: packages/workspace/src/cli-args.ts
 - resource: README.md
-- resource: docs/knowledge/data/backlog/expo-bridge-agent-guidance.md
+- resource: docs/knowledge/data/archive/next-release/backlog/expo-bridge-agent-guidance.md
 - resource: https://github.com/plume-works/agent-devcontainer/blob/main/.agents/plugins/agentdev/skills/template-consume/references/consumption-guide.md
 ---
 

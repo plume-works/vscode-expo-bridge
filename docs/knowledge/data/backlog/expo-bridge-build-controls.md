@@ -1,16 +1,14 @@
 ---
 type: task
 created: 2026-10-28
-stage: planned
+stage: pending
+rank: 200
 priority: high
 description: Revise the Expo bridge panel's build controls to follow the CMake Tools extension's layout and behaviour, including a way to stop a running build, which the bridge has none of.
-generated:
-  by: claude-code/opus-5.5
-  at: 2026-10-28T16:52:14Z
 sources:
 - resource: docs/protocol.md
 - resource: https://github.com/microsoft/vscode-cmake-tools
-- resource: docs/knowledge/data/plans/20261026-expo-bridge-panel.md
+- resource: docs/knowledge/data/archive/next-release/plans/20261026-expo-bridge-panel.md
 ---
 
 # Revise the Expo bridge build controls after CMake Tools
@@ -36,7 +34,8 @@ workspace to ask for that while the build request is still out. The protocol has
 no such request today, and the host's runner keeps no handle to the child
 process.
 
-Anchors in `plume-works/vscode-expo-bridge` at `f269245`:
-`packages/host/src/exec.ts:13` — `run`, which keeps no handle to the child;
-`packages/host/src/build.ts:153` — the eas-cli run;
-`packages/workspace/src/ui.ts:125` — the panel's `build`.
+Anchors:
+
+- `packages/host/src/exec.ts@run` — keeps no handle to the child process
+- `packages/host/src/build.ts@build` — the eas-cli run
+- `packages/workspace/src/ui.ts@activateUi.build` — the panel's build

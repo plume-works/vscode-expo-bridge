@@ -36,7 +36,9 @@ user's consent:
   trust.
 - **Nothing the container writes configures the bridge.** Trust, cooldowns, and the token
   are never read from workspace settings, `devcontainer.json`, or any other file the
-  container can write.
+  container can write. The shell of the fix terminal is not such a setting: the host reads
+  it from the merged `terminal.integrated` profile on purpose, as VS Code does for every
+  local terminal. Workspace settings can therefore choose that shell, which adds no reach.
 - **Every invocation is treated as possibly the container's.** VS Code passes a command
   handler nothing that identifies the calling extension or host, so pairing the two
   extensions is not a boundary. The host resolves the workspace's host path from its own

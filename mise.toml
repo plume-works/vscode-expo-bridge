@@ -1,2 +1,3 @@
 [tools]
 uv = "0.14.0"
+"github:iwe-org/iwe" = { version = "0.40.0", version_prefix = "iwe-v" }

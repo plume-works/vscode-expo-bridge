@@ -9,28 +9,7 @@ frontmatter:
     description: { type: string }
     resource: { type: string }
     tags: { type: array, items: { type: string } }
-    status:
-      enum: [draft, stable, deprecated]
-      description: OKF lifecycle (SPEC §5.4); omit when stable
     stale_after: { type: string, format: date }
-    generated:
-      type: object
-      required: [by]
-      properties:
-        by:
-          {
-            type: string,
-            description: 'actor — <producer>/<version>, human:<id>, or process:<id>',
-          }
-        at:
-          {
-            type: string,
-            description: ISO 8601 datetime of last meaningful change,
-          }
-    verified:
-      anyOf:
-        - $ref: '#/$defs/verification'
-        - { type: array, items: { $ref: '#/$defs/verification' } }
     sources:
       type: array
       items:
@@ -48,10 +27,3 @@ frontmatter:
       properties:
         from: { type: string, format: date }
         to: { type: string, format: date }
-  $defs:
-    verification:
-      type: object
-      required: [by]
-      properties:
-        by: { type: string }
-        at: { type: string }

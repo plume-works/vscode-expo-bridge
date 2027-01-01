@@ -1,17 +1,15 @@
 ---
 type: someday
 description: Let the VS Code Expo bridge build on the Mac for a Codespace opened from VS Code on that Mac, by packing the workspace in the container and sending it, and the results back, over VS Code's command routing instead of a shared folder.
-generated:
-  by: claude-code/opus-5.5
-  at: 2026-10-28T16:52:14Z
 sources:
-- resource: docs/knowledge/data/plans/20261015-vscode-expo-bridge.md
+- resource: docs/knowledge/data/archive/next-release/plans/20261015-vscode-expo-bridge.md
 ---
 
 # Build on the Mac for a Codespace through the Expo bridge
 
-The [VS Code Expo bridge](../plans/20261015-vscode-expo-bridge.md) builds on the
-Mac only for a local Dev Containers window: the host extension finds the
+The [VS Code Expo
+bridge](../archive/next-release/plans/20261015-vscode-expo-bridge.md) builds on
+the Mac only for a local Dev Containers window: the host extension finds the
 workspace's folder on the Mac, builds from it, and returns the log, the `.app`
 archive, and screenshots through `.tmp/expo-bridge/` in that shared folder. A
 Codespace opened from VS Code on a Mac has the same host extension, simulator,
