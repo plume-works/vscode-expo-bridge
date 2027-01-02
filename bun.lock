@@ -9,20 +9,20 @@
         "@types/vscode": "1.93.0",
         "@vscode/vsce": "4.1.1",
         "ovsx": "1.5.0",
-        "prettier": "3.8.4",
+        "prettier": "3.10.3",
         "typescript": "7.1.2",
       },
     },
     "packages/host": {
       "name": "vscode-expo-bridge-host",
-      "version": "0.4.5",
+      "version": "0.4.8",
       "dependencies": {
         "@plume-works/expo-bridge-protocol": "workspace:*",
       },
     },
     "packages/pack": {
       "name": "vscode-expo-bridge",
-      "version": "0.4.5",
+      "version": "0.4.8",
     },
     "packages/protocol": {
       "name": "@plume-works/expo-bridge-protocol",
@@ -34,7 +34,7 @@
     },
     "packages/workspace": {
       "name": "vscode-expo-bridge-workspace",
-      "version": "0.4.5",
+      "version": "0.4.8",
       "dependencies": {
         "@plume-works/expo-bridge-protocol": "workspace:*",
         "jsonc-parser": "3.3.1",
@@ -408,7 +408,7 @@
 
     "powershell-utils": ["powershell-utils@0.2.1", "", {}, "sha512-C+y9x90UElAddDZmV4qOx9W53B61PO7cIqWz2dQsWlwswuq4mr8NEwytdGKboYbQlGZ3awrkTeNvcZiZNHnQ8A=="],
 
-    "prettier": ["prettier@3.8.4", "", { "bin": { "prettier": "bin/prettier.cjs" } }, "sha512-N2MylSdi48+5N/6S5j+maeHbUSIzzZ5uOcX5Hm4QpV8Dkb1HFjfAKTKX6yNPJQD9AhcT3ifHNB66tWTTJDi11Q=="],
+    "prettier": ["prettier@3.10.3", "", { "bin": { "prettier": "bin/prettier.cjs" } }, "sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA=="],
 
     "proper-lockfile": ["proper-lockfile@4.1.2", "", { "dependencies": { "graceful-fs": "^4.2.4", "retry": "^0.12.0", "signal-exit": "^3.0.2" } }, "sha512-TjNPblN4BwAWMXU8s9AEz4JmQxnD1NNL7bNOY/AKUzyamc379FWASUhc/K1pL2noVb+XmZKLL68cjzLsiOAMaA=="],
 
