@@ -33,8 +33,8 @@ publishing token.
   `curl -s https://open-vsx.org/api/plume-works`.
 - On Open VSX, each of the three extensions has a GitHub Actions trusted
   publisher for this repository, the workflow `release.yml`, and the environment
-  `release`. Read: the Open VSX step in the log of the latest release run, which
-  reports a trusted publishing token for each extension.
+  `release`. Read: the Open VSX step in the log of the latest release run that
+  succeeded, which reports a trusted publishing token for each extension.
 
 ## Constraints
 
@@ -42,3 +42,14 @@ publishing token.
   environment that its registration names. A rename of the repository, of
   `release.yml`, or of the environment `release` needs the same change in the
   registrations.
+- Open VSX refuses a publish, even with a trusted publishing token, unless the
+  publisher's account has signed the Eclipse publisher agreement. The profile
+  page `https://open-vsx.org/user-settings/profile` shows the agreement after a
+  login with Eclipse.
+
+## Failure effects
+
+- When the Open VSX step fails, the version is already on the Marketplace, but
+  the extensions that did not publish stay at their earlier version on Open VSX,
+  and no GitHub Release exists. A rerun of the failed `publish` job completes
+  the release, because both registries skip a version that they already have.
