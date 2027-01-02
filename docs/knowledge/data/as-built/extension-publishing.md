@@ -25,6 +25,10 @@ publishing token.
   `gh api repos/plume-works/vscode-expo-bridge/environments/release`.
 - That environment deploys only from `v*` tags. Read:
   `gh api repos/plume-works/vscode-expo-bridge/environments/release/deployment-branch-policies`.
+- The Marketplace publisher `plume-works` has a GitHub Actions trusted
+  publishing policy for this repository, the workflow `release.yml`, and the
+  environment `release`. Read: the Trusted Publishing tab of the publisher on
+  `https://marketplace.visualstudio.com/manage`.
 - The Open VSX namespace `plume-works` is verified. Read:
   `curl -s https://open-vsx.org/api/plume-works`.
 - On Open VSX, each of the three extensions has a GitHub Actions trusted
